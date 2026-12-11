@@ -1,5 +1,5 @@
 // Public browser configuration only. Never put service_role here.
 window.STUDYHUB_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT.supabase.co",
-  supabaseAnonKey: "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY"
+  supabaseUrl: "https://icooaeeyfledlisdyfvw.supabase.co",
+  supabaseAnonKey: "sb_publishable_AroEoQR1LL6XDfXaIwFNsQ_w_yX1JFn"
 };
